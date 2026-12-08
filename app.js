@@ -1,3 +1,3 @@
-const awsKey = "AKIAIOSFODNN7EXAMPLE";
+const password = "Admin@123";
 
 console.log("Hello World");
